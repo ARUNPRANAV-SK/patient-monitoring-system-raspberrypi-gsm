@@ -10,21 +10,6 @@ An IoT-enabled, hardware-software integrated clinical patient monitoring system 
 
 ---
 
-## 👥 Student Project Team & Roles
-
-*   **Arun Pranav SK** (Reg No. 710723106012) — *Lead System Architecture & Embedded Python Programming*
-*   **Devaramya GM** (Reg No. 710723106022) — *Biomedical Sensor Calibrations & Interface Electronics*
-*   **Dhivya KV** (Reg No. 710723106026) — *GSM Network Communications & SMS Alert Layer Design*
-*   **Gobika N** (Reg No. 710723106030) — *LCD Display Drivers & Hardware Integration Testing*
-
-### 🎓 Academic Supervision & Institution
-*Department of Electronics and Communication Engineering, Dr. N.G.P. Institute of Technology, Coimbatore.*
-*   **Mrs. S. Sasikala, M.E, (Ph.D)** — *Project Supervisor & Guide (Assistant Professor, Dept. of ECE)*
-*   **Dr. P. Sampath, M.E, Ph.D.** — *Head of the Department (Professor, Dept. of ECE)*
-*   **Dr. K. Sakthisudhan, M.E., Ph.D.** — *Mini-project Coordinator (Professor, Dept. of ECE)*
-
----
-
 ## 📄 Abstract
 
 Real-time monitoring of patients is critically important in modern healthcare because intervention must be timely and outcomes improved. In this project, we propose a low-cost, reliable patient monitoring system that is monitored with the help of a Raspberry Pi microcontroller and GSM module to monitor two vital parameters: heart rate and body temperature. Biomedical sensors collect data in real time which can then be processed by the Raspberry Pi. A pulse sensor measures heart rate while a digital temperature sensor measures body temperature. When the reading is abnormal, the system sends an SMS alert through the GSM module to the registered caregiver or medical personnel, making it possible to respond promptly without direct supervision.
@@ -177,6 +162,21 @@ During simulation runs, the device was matched against clinical-grade comparativ
 ![Hardware Prototype Setup](images/hardware_setup.jpg)
 
 *Figure 6.1: Physical hardware prototype showing the Raspberry Pi, GSM shield, MCP3008 converter, I2C LCD, and connected biomedical sensory leads.*
+
+---
+
+## 👥 Student Project Team & Roles
+
+*   **Arun Pranav SK** (Reg No. 710723106012) — *Lead System Architecture & Embedded Python Programming*
+*   **Devaramya GM** (Reg No. 710723106022) — *Biomedical Sensor Calibrations & Interface Electronics*
+*   **Dhivya KV** (Reg No. 710723106026) — *GSM Network Communications & SMS Alert Layer Design*
+*   **Gobika N** (Reg No. 710723106030) — *LCD Display Drivers & Hardware Integration Testing*
+
+### 🎓 Academic Supervision & Institution
+*Department of Electronics and Communication Engineering, Dr. N.G.P. Institute of Technology, Coimbatore.*
+*   **Mrs. S. Sasikala, M.E, (Ph.D)** — *Project Supervisor & Guide (Assistant Professor, Dept. of ECE)*
+*   **Dr. P. Sampath, M.E, Ph.D.** — *Head of the Department (Professor, Dept. of ECE)*
+*   **Dr. K. Sakthisudhan, M.E., Ph.D.** — *Mini-project Coordinator (Professor, Dept. of ECE)*
 
 ---
 
