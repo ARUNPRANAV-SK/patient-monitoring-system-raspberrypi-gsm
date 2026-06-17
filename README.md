@@ -6,6 +6,8 @@
 [![Interface - SPI / I2C / UART](https://img.shields.io/badge/Interface-SPI%20%2F%20I2C%20%2F%20UART-green)](#hardware-interconnection-matrix)
 [![Field - Electronics & Communication Engineering](https://img.shields.io/badge/Field-Electronics%20%26%20Communication%2520Engineering-darkblue)](https://drngpit.ac.in/)
 
+![Project Thumbnail](images/thumbnail.png)
+
 An IoT-enabled, hardware-software integrated clinical patient monitoring system designed to continuously track vital human physiological signs—specifically body temperature and pulse/heart rate—in real time. In the event of abnormal health metric readings, the system leverages a GSM transceiver to dispatch automated emergency SMS alerts directly to medical caregivers, eliminating the strict requirement for constant internet connectivity.
 
 ---
